@@ -6,7 +6,10 @@
     { "url": "https://sportsbite.org/channels", "type": "json" }
   ],
   "betaSites": [
-    { "name": "AnimePahe", "url": "https://animepahe.pw/", "enabled": true, "category": "Anime", "movie": "https://animepahe.pw/#play=movie-{id}", "tv": "https://animepahe.pw/#play=tv-{id}-{s}-{e}", "script": "pahe", "ua": "native", "lang": "ja", "origAudio": true, "subs": true, "quality": "1080p", "mirrors": ["https://animepahe.com/", "https://animepahe.org/"] }
+    { "name": "AnimePahe", "url": "https://animepahe.pw/", "enabled": true, "category": "Anime", "movie": "https://animepahe.pw/#play=movie-{id}", "tv": "https://animepahe.pw/#play=tv-{id}-{s}-{e}", "script": "pahe", "ua": "native", "lang": "ja", "origAudio": true, "subs": true, "quality": "1080p", "mirrors": ["https://animepahe.com/", "https://animepahe.org/"] },
+    { "name": "Re:ANIME", "url": "https://reanime.cz/", "enabled": true, "category": "Anime", "tvFind": "https://reanime.cz/search?q={q}#find=/anime/&ep=/watch/{name}?ep={a}", "lang": "ja", "origAudio": true, "subs": true, "mirrors": ["https://reanime.to/", "https://reanime.wtf/"] },
+    { "name": "Miruro", "url": "https://miruro.to/", "enabled": true, "category": "Anime", "movie": "https://miruro.to/#play=movie-{id}", "tv": "https://miruro.to/#play=tv-{id}-{s}-{e}", "script": "miruro", "lang": "ja", "origAudio": true, "subs": true, "quality": "1080p", "mirrors": ["https://www.miruro.com/", "https://miruro.cx/"] },
+    { "name": "Anikoto", "url": "https://anikototv.bz/", "enabled": true, "category": "Anime", "tvFind": "https://anikototv.bz/filter?keyword={q}#find=/watch/&ep=/watch/{name}/ep-{a}", "lang": "ja", "origAudio": true, "subs": true, "mirrors": ["https://anikototv.to/"] }
   ],
   "sites": [
     { "name": "CrackStreams", "url": "https://mycrackstreams.org/", "enabled": true, "category": "Live Sports" },
