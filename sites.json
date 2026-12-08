@@ -5,6 +5,9 @@
     { "url": "https://thedaddy.pk/24-7-channels.php", "mirrors": ["https://dlhd.pk/24-7-channels.php", "https://dlstreams.st/24-7-channels.php", "https://dlhd.st/24-7-channels.php", "https://dlive.sx/24-7-channels.php"], "type": "cards" },
     { "url": "https://sportsbite.org/channels", "type": "json" }
   ],
+  "betaSites": [
+    { "name": "AnimePahe", "url": "https://animepahe.pw/", "enabled": true, "category": "Anime", "movie": "https://animepahe.pw/#play=movie-{id}", "tv": "https://animepahe.pw/#play=tv-{id}-{s}-{e}", "script": "pahe", "ua": "native", "lang": "ja", "origAudio": true, "subs": true, "quality": "1080p", "mirrors": ["https://animepahe.com/", "https://animepahe.org/"] }
+  ],
   "sites": [
     { "name": "CrackStreams", "url": "https://mycrackstreams.org/", "enabled": true, "category": "Live Sports" },
     { "name": "CrackStreams (mx)", "url": "https://crackstreams.mx/", "enabled": true, "category": "Live Sports", "down": "2026-12-08" },
